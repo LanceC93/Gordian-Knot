@@ -1,10 +1,11 @@
 import Navbar from "../components/Navbar";
-
+import AddEventForm
+ from "../components/AddEventForm";
 export default function Add() {
   return (
     <div>
       <Navbar/>
-      <h1>Hello!</h1>
+      <AddEventForm/>
     </div>
   );
 }
